@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+}
+ul,ol{
+    list-style-type: none;
+}
+body{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+header{
+    background-color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+header nav div{
+    gap: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}

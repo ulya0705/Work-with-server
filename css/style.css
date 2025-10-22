@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+}
+ul,ol{
+    list-style-type: none;
+}
+body{
+    padding-left: 5%;
+    padding-right: 5%;
+}
+header{
+    background-color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+header nav div{
+    gap: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+main ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+main ul li{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: 1px solid black;
+    width: 200px;
+
+}
+main ul li h2{
+    height: 47px;
+}
